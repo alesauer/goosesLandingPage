@@ -1,0 +1,18 @@
+{
+  "name": "GOOSES — Educação, Consultoria e Tecnologia",
+  "short_name": "GOOSES",
+  "description": "Conhecimento para aprender. Tecnologia para transformar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#58CC02",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

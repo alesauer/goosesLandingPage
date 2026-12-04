@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:server": "esbuild server/prodServer.ts --bundle --platform=node --format=esm --outfile=dist-server/server.mjs",
+    "start": "node dist-server/server.mjs",
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit"
   },

@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Nunito", "Nunito Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Nunito Sans", "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-gooses-green: #58CC02;
+  --color-gooses-green-shadow: #46A302;
+  --color-gooses-green-dark: #238636;
+  --color-gooses-mint: #C2FCE3;
+  --color-gooses-mint-soft: #EDFEF6;
+
+  --color-gooses-blue: #1CB0F6;
+  --color-gooses-blue-shadow: #1899D6;
+  --color-gooses-blue-soft: #EBF8FF;
+
+  --color-gooses-purple: #8B5CF6;
+  --color-gooses-purple-shadow: #7C3AED;
+  --color-gooses-purple-soft: #F3EEFF;
+
+  --color-gooses-yellow: #FFC800;
+  --color-gooses-yellow-shadow: #E0A800;
+  --color-gooses-yellow-soft: #FFFBEB;
+
+  --color-gooses-coral: #FF6B6B;
+  --color-gooses-coral-shadow: #E05252;
+  --color-gooses-coral-soft: #FFF1F1;
+
+  --color-gooses-ink: #172033;
+  --color-gooses-muted: #52607A;
+  --color-gooses-surface: #F7F9FC;
+  --color-gooses-border: #E2E8F0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-gooses-ink);
+    background-color: #ffffff;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #1CB0F6;
+    outline-offset: 2px;
+    border-radius: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Signature tactile soft-tech rounded button utilities */
+.btn-tactile {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  border-radius: 1rem;
+  transition: transform 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 150ms ease,
+    border-color 150ms ease;
+  user-select: none;
+  cursor: pointer;
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.btn-tactile:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-green {
+  background-color: #58CC02;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #46A302;
+}
+.btn-green:hover:not(:disabled) {
+  background-color: #61DC05;
+}
+.btn-green:active:not(:disabled) {
+  box-shadow: 0 1px 0 #46A302;
+}
+
+.btn-blue {
+  background-color: #1CB0F6;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #1899D6;
+}
+.btn-blue:hover:not(:disabled) {
+  background-color: #32BCFF;
+}
+.btn-blue:active:not(:disabled) {
+  box-shadow: 0 1px 0 #1899D6;
+}
+
+.btn-purple {
+  background-color: #8B5CF6;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #7C3AED;
+}
+.btn-purple:hover:not(:disabled) {
+  background-color: #9A6FFA;
+}
+.btn-purple:active:not(:disabled) {
+  box-shadow: 0 1px 0 #7C3AED;
+}
+
+.btn-outline {
+  background-color: #ffffff;
+  color: #172033;
+  border: 2px solid #E2E8F0;
+  box-shadow: 0 4px 0 #CBD5E1;
+}
+.btn-outline:hover:not(:disabled) {
+  background-color: #F7F9FC;
+  border-color: #CBD5E1;
+}
+.btn-outline:active:not(:disabled) {
+  box-shadow: 0 1px 0 #CBD5E1;
+}
+
+.btn-yellow {
+  background-color: #FFC800;
+  color: #172033;
+  box-shadow: 0 4px 0 #D9A700;
+}
+.btn-yellow:hover:not(:disabled) {
+  background-color: #FFD22E;
+}
+.btn-yellow:active:not(:disabled) {
+  box-shadow: 0 1px 0 #D9A700;
+}
+
+/* Soft tech card with subtle tactile elevation */
+.card-soft {
+  background-color: #ffffff;
+  border: 2px solid #E5ECF5;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 0 #E5ECF5;
+  transition: transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.card-soft-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 #DCE6F2;
+}
+
+/* Subtle dot pattern for decorative soft-tech sections */
+.bg-soft-dots {
+  background-image: radial-gradient(rgba(23, 32, 51, 0.06) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
